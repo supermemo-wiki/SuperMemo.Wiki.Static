@@ -1,0 +1,44 @@
+/* SuperMemo.wiki frozen copy: the archive notice, plus the responsive layout Wiki.js
+   produced with JavaScript (the pages are rendered at desktop width). Breakpoints are Vuetify 2's. */
+.frozen-notice {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 16px; font-size: 13px; line-height: 20px;
+  background: #e3f2fd; color: #0d47a1; border-bottom: 1px solid #bbdefb;
+}
+.frozen-notice .v-icon { color: #1976d2; font-size: 18px; }
+.frozen-nav-toggle, .frozen-scrim { display: none !important; }
+.tabset > .tabset-tabs > li { cursor: pointer; }
+
+@media (max-width: 1263.98px) {
+  .page-col-sd { display: none !important; }
+}
+
+@media (max-width: 959.98px) {
+  header.nav-header, header.nav-header .v-toolbar__content { height: 56px !important; }
+  /* The right-hand header buttons are gone: give the site title the room. */
+  header.nav-header .layout > .flex:first-child { flex: 1 1 auto !important; max-width: none !important; }
+  main.v-main { padding: 56px 0 0 0 !important; }
+  nav.v-navigation-drawer {
+    top: 0 !important; max-height: 100% !important; z-index: 7 !important;
+    transform: translateX(-100%) !important; transition: transform .2s cubic-bezier(.4,0,.2,1);
+  }
+  html.frozen-nav-open nav.v-navigation-drawer {
+    transform: translateX(0) !important;
+    box-shadow: 0 8px 10px -5px rgba(0,0,0,.2), 0 16px 24px 2px rgba(0,0,0,.14), 0 6px 30px 5px rgba(0,0,0,.12);
+  }
+  footer.v-footer { padding-left: 16px !important; }
+  .frozen-nav-toggle { display: inline-flex !important; z-index: 5; }
+  html.frozen-nav-open .frozen-scrim {
+    display: block !important; position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+    background: rgba(33,33,33,.46); z-index: 6;
+  }
+}
+
+@media (max-width: 599.98px) {
+  .frozen-breadcrumbs, .frozen-breadcrumbs + hr { display: none !important; }
+  header.nav-header .v-toolbar__title { margin-left: 4px !important; margin-right: 4px !important; }
+}
+
+@media print {
+  .frozen-notice, .frozen-nav-toggle, .frozen-scrim { display: none !important; }
+}
