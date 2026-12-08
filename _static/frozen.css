@@ -1,11 +1,19 @@
 /* SuperMemo.wiki frozen copy: the archive notice, plus the responsive layout Wiki.js
    produced with JavaScript (the pages are rendered at desktop width). Breakpoints are Vuetify 2's. */
 .frozen-notice {
-  display: flex; align-items: center; gap: 8px;
-  padding: 6px 16px; font-size: 13px; line-height: 20px;
-  background: #e3f2fd; color: #0d47a1; border-bottom: 1px solid #bbdefb;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 10px 16px; font-size: 15px; line-height: 22px; font-weight: 600;
+  background: #ffc107; color: #1a1a1a;
 }
-.frozen-notice .v-icon { color: #1976d2; font-size: 18px; }
+.frozen-notice .v-icon { color: #1a1a1a; font-size: 20px; }
+/* Desktop: the notice sits in the middle of the black header bar, where the search box was. */
+@media (min-width: 960px) {
+  .frozen-notice {
+    position: fixed; top: 13px; left: 50%; transform: translateX(-50%); z-index: 6;
+    padding: 7px 18px; border-radius: 19px; white-space: nowrap;
+    box-shadow: 0 2px 6px rgba(0,0,0,.35);
+  }
+}
 .frozen-nav-toggle, .frozen-scrim { display: none !important; }
 .tabset > .tabset-tabs > li { cursor: pointer; }
 
